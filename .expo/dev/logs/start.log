@@ -1,0 +1,13 @@
+{"_e":"root:init","_t":1779463443386,"format":"v0-jsonl","version":"56.1.10"}
+{"_e":"env:mode","_t":1779463443386,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1779463443387,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1779463448672,"mode":"development","web":false,"baseUrl":"","asyncRoutes":false,"routerRoot":"../../../app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1779463448792,"serverRoot":"../../..","projectRoot":"../../..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"metro:instantiate","_t":1779463448971,"atlas":false,"workers":1,"host":"::","port":8083}
+{"_e":"root:init","_t":1779463480137,"format":"v0-jsonl","version":"56.1.10"}
+{"_e":"env:mode","_t":1779463480137,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1779463480138,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1779463483134,"mode":"development","web":false,"baseUrl":"","asyncRoutes":false,"routerRoot":"../../../app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1779463483263,"serverRoot":"../../..","projectRoot":"../../..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"metro:instantiate","_t":1779463483441,"atlas":false,"workers":1,"host":"::","port":8084}
+{"_e":"metro:client_log","_t":1779463498014,"level":"error","data":["Project is incompatible with this version of Expo Go\n\n• The installed version of Expo Go is for SDK 54.0.0.\n• The project you opened uses SDK 52.\n\nHow to fix this error:\n\nEither upgrade this project to SDK 54.0.0, or launch it in an iOS simulator. It is not possible to install an older version of Expo Go for iOS devices, only the latest version is supported.\n\n[Learn how to upgrade to SDK 54.](https://docs.expo.dev/workflow/upgrading-expo-sdk-walkthrough/)\n\n[https://expo.dev/go?sdkVersion=52&platform=ios&device=false](Learn how to install Expo Go for SDK 52 in an iOS Simulator.)"]}
